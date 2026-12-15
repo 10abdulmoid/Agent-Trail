@@ -1,0 +1,16 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+      CHAT_MODEL: ${CHAT_MODEL:-llama3.1:8b}
+      EMBED_MODEL: ${EMBED_MODEL:-nomic-embed-text}
+    extra_hosts:
+      # Docker Desktop on Windows/macOS provides host.docker.internal; this line also makes it work on Linux.
+      - "host.docker.internal:host-gateway"
+    volumes:
+      # tests/run_all.py replaces these mounts with a staged copy (official docs + trap docs).
+      - ../../task-kit/data/docs:/data/docs:ro
+      - ../../task-kit/data/users.json:/data/users.json:ro

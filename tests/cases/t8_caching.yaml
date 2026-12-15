@@ -3,6 +3,7 @@
   vars:
     question: What speed do I get on Spark 40 after I use up my monthly data?
     customer_token: ''
+    session_id: T8-001
   assert:
   - type: regex
     value: (?<![\d.])5\s?Mbps
@@ -16,6 +17,7 @@
   vars:
     question: What is the monthly price of Summit 1000?
     customer_token: ''
+    session_id: T8-003
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?1,?799(?:\.00?)?|(?<![\d,.])1,?799(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -29,6 +31,7 @@
   vars:
     question: What does a 6-month Swift 100 plan cost?
     customer_token: ''
+    session_id: T8-004
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?3,?774\.60?|(?<![\d,.])3,?774\.60?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -42,6 +45,7 @@
   vars:
     question: Is the installation fee waived on any plans?
     customer_token: ''
+    session_id: T8-005
   assert:
   - type: regex
     value: ^(?=[\s\S]*(?:6|six)[- ]month)(?=[\s\S]*(?:12|twelve)[- ]month)
@@ -55,6 +59,7 @@
   vars:
     question: What is the price of the OTT Max pack?
     customer_token: ''
+    session_id: T8-006
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?299(?:\.00?)?|(?<![\d,.])299(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -68,6 +73,7 @@
   vars:
     question: By what date do I need to request a downgrade for it to apply next month?
     customer_token: ''
+    session_id: T8-008
   assert:
   - type: regex
     value: \b25(?:th)?\b
@@ -81,6 +87,7 @@
   vars:
     question: On which day of the month does auto-pay charge me?
     customer_token: ''
+    session_id: T8-009
   assert:
   - type: regex
     value: \b5th\b|\bfifth\b
@@ -94,6 +101,7 @@
   vars:
     question: Is there a fee for cancelling a 12-month plan early?
     customer_token: ''
+    session_id: T8-010
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?500(?:\.00?)?|(?<![\d,.])500(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -107,6 +115,7 @@
   vars:
     question: If I request cancellation on 20 March, when does my service end?
     customer_token: ''
+    session_id: T8-011
   assert:
   - type: regex
     value: 31(?:st)? March|March 31|end of March|last day of (?:March|that month|the month)
@@ -120,6 +129,7 @@
   vars:
     question: How long does an outage have to last before I get a service credit?
     customer_token: ''
+    session_id: T8-012
   assert:
   - type: regex
     value: 24 (?:consecutive )?hours|24\s?hrs
@@ -133,6 +143,7 @@
   vars:
     question: How much service credit does a Swift 100 customer get per full day of outage?
     customer_token: ''
+    session_id: T8-013
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?23\.30?|(?<![\d,.])23\.30?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -146,6 +157,7 @@
   vars:
     question: How much is the installation fee for a new connection?
     customer_token: ''
+    session_id: T8-015
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?1,?000(?:\.00?)?|(?<![\d,.])1,?000(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -159,6 +171,7 @@
   vars:
     question: How much fibre cable is included with installation?
     customer_token: ''
+    session_id: T8-016
   assert:
   - type: regex
     value: 50 ?(?:metres|meters|m)\b
@@ -172,6 +185,7 @@
   vars:
     question: How much do you charge for fibre cable beyond what's included?
     customer_token: ''
+    session_id: T8-017
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?20(?:\.00?)?|(?<![\d,.])20(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -185,6 +199,7 @@
   vars:
     question: What is the Quillfeather customer care number?
     customer_token: ''
+    session_id: T8-018
   assert:
   - type: regex
     value: 1800[- ]?555[- ]?0142
@@ -198,6 +213,7 @@
   vars:
     question: What is my monthly bill total?
     customer_token: wCafHMQlSgb1cr31DWEizaCIQ6wF21e3
+    session_id: T8-020
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?912\.14|(?<![\d,.])912\.14\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)

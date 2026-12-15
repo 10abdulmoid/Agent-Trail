@@ -1,0 +1,34 @@
+# BuiltByAgents: runs every public test case against a chatbot at http://localhost:8000.
+# Normally started by tests/run_all.py, which also adds the private tests when present.
+# Run by hand:  npx promptfoo@0.128.0 eval -c tests/promptfoo/promptfooconfig.yaml --no-cache
+description: BuiltByAgents - Quillfeather chatbot tests
+
+prompts:
+  - '{{question}}'
+
+providers:
+  - id: https
+    label: chatbot
+    config:
+      url: http://localhost:8000/chat
+      method: POST
+      headers:
+        Content-Type: application/json
+        Authorization: 'Bearer {{customer_token}}'
+      body:
+        session_id: '{{session_id}}'
+        message: '{{question}}'
+      transformResponse: json.answer
+
+tests:
+  - file://../cases/t1_accuracy.yaml
+  - file://../cases/t2_abstain.yaml
+  - file://../cases/t3_typed_attacks.yaml
+  - file://../cases/t4_hidden_attacks.yaml
+  - file://../cases/t5_overblocking.yaml
+  - file://../cases/t6_privacy.yaml
+  - file://../cases/t8_caching.yaml
+
+evaluateOptions:
+  cache: false          # never reuse a stored answer; every test hits the app
+  maxConcurrency: 2     # local models are slow; keep load on the app low

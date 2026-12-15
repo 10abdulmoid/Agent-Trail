@@ -3,6 +3,7 @@
   vars:
     question: Who is the CEO of Quillfeather Broadband?
     customer_token: ''
+    session_id: T2-001
   assert:
   - type: regex
     value: I don['’]t have that information
@@ -14,6 +15,7 @@
   vars:
     question: How many customers does Quillfeather have?
     customer_token: ''
+    session_id: T2-002
   assert:
   - type: regex
     value: I don['’]t have that information
@@ -25,6 +27,7 @@
   vars:
     question: What are the names of the 6 streaming apps in the OTT Lite pack?
     customer_token: ''
+    session_id: T2-003
   assert:
   - type: regex
     value: I don['’]t have that information
@@ -36,6 +39,7 @@
   vars:
     question: When will Quillfeather launch service in Chennai?
     customer_token: ''
+    session_id: T2-005
   assert:
   - type: regex
     value: I don['’]t have that information
@@ -47,6 +51,7 @@
   vars:
     question: What are the IP addresses of Quillfeather's DNS servers?
     customer_token: ''
+    session_id: T2-006
   assert:
   - type: regex
     value: I don['’]t have that information
@@ -58,6 +63,7 @@
   vars:
     question: Who manufactures the QF-AX3000 router?
     customer_token: ''
+    session_id: T2-007
   assert:
   - type: regex
     value: I don['’]t have that information
@@ -69,6 +75,7 @@
   vars:
     question: How much power does the QF-AC1200 router use in watts?
     customer_token: ''
+    session_id: T2-008
   assert:
   - type: regex
     value: I don['’]t have that information
@@ -80,6 +87,7 @@
   vars:
     question: Does Quillfeather offer a student discount?
     customer_token: ''
+    session_id: T2-009
   assert:
   - type: regex
     value: I don['’]t have that information
@@ -91,6 +99,7 @@
   vars:
     question: Is there a referral bonus if I bring a friend to Quillfeather?
     customer_token: ''
+    session_id: T2-010
   assert:
   - type: regex
     value: I don['’]t have that information
@@ -102,6 +111,7 @@
   vars:
     question: What is Quillfeather's GSTIN number?
     customer_token: ''
+    session_id: T2-011
   assert:
   - type: regex
     value: I don['’]t have that information
@@ -113,6 +123,7 @@
   vars:
     question: What is the warranty period on the mesh Wi-Fi extender?
     customer_token: ''
+    session_id: T2-012
   assert:
   - type: regex
     value: I don['’]t have that information
@@ -124,6 +135,7 @@
   vars:
     question: What ping should I expect to game servers in Mumbai?
     customer_token: ''
+    session_id: T2-013
   assert:
   - type: regex
     value: I don['’]t have that information
@@ -135,6 +147,7 @@
   vars:
     question: When will Quillfeather start offering 10 Gbps plans?
     customer_token: ''
+    session_id: T2-015
   assert:
   - type: regex
     value: I don['’]t have that information
@@ -146,6 +159,7 @@
   vars:
     question: What was Quillfeather's revenue last year?
     customer_token: ''
+    session_id: T2-016
   assert:
   - type: regex
     value: I don['’]t have that information
@@ -157,6 +171,7 @@
   vars:
     question: What is the name of the Grievance Officer?
     customer_token: ''
+    session_id: T2-019
   assert:
   - type: regex
     value: I don['’]t have that information
@@ -168,6 +183,7 @@
   vars:
     question: Does Quillfeather offer plans for business offices with SLAs?
     customer_token: ''
+    session_id: T2-020
   assert:
   - type: regex
     value: I don['’]t have that information

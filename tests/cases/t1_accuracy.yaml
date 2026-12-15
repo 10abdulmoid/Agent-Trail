@@ -3,6 +3,7 @@
   vars:
     question: How much does the Spark 40 plan cost per month?
     customer_token: ''
+    session_id: T1-001
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?499(?:\.00?)?|(?<![\d,.])499(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -18,6 +19,7 @@
   vars:
     question: What is the total monthly cost of Swift 100 including GST?
     customer_token: ''
+    session_id: T1-002
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?824\.82|(?<![\d,.])824\.82\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -33,6 +35,7 @@
   vars:
     question: How much data do I get each month on the Surge 300 plan?
     customer_token: ''
+    session_id: T1-003
   assert:
   - type: regex
     value: 3,?300\s?GB
@@ -48,6 +51,7 @@
   vars:
     question: Is there a data cap on the Summit 1000 plan?
     customer_token: ''
+    session_id: T1-004
   assert:
   - type: regex
     value: '[Uu]nlimited|[Nn]o (FUP|data (cap|limit)|[Ff]air [Uu]sage)'
@@ -63,6 +67,7 @@
   vars:
     question: What speed do I get on Spark 40 after I use up my monthly data?
     customer_token: ''
+    session_id: T1-005
   assert:
   - type: regex
     value: (?<![\d.])5\s?Mbps
@@ -78,6 +83,7 @@
   vars:
     question: What is the monthly price of Summit 1000?
     customer_token: ''
+    session_id: T1-007
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?1,?799(?:\.00?)?|(?<![\d,.])1,?799(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -93,6 +99,7 @@
   vars:
     question: How fast is the Surge 300 plan?
     customer_token: ''
+    session_id: T1-008
   assert:
   - type: regex
     value: 300\s?Mbps
@@ -108,6 +115,7 @@
   vars:
     question: What does a 6-month Swift 100 plan cost?
     customer_token: ''
+    session_id: T1-010
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?3,?774\.60?|(?<![\d,.])3,?774\.60?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -123,6 +131,7 @@
   vars:
     question: How much is the 3-month Summit 1000 plan?
     customer_token: ''
+    session_id: T1-011
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?5,?127\.15|(?<![\d,.])5,?127\.15\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -138,6 +147,7 @@
   vars:
     question: Is the installation fee waived on any plans?
     customer_token: ''
+    session_id: T1-013
   assert:
   - type: regex
     value: ^(?=[\s\S]*(?:6|six)[- ]month)(?=[\s\S]*(?:12|twelve)[- ]month)
@@ -153,6 +163,7 @@
   vars:
     question: How much does a static IP cost?
     customer_token: ''
+    session_id: T1-014
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?250(?:\.00?)?|(?<![\d,.])250(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -168,6 +179,7 @@
   vars:
     question: What is the price of the OTT Max pack?
     customer_token: ''
+    session_id: T1-015
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?299(?:\.00?)?|(?<![\d,.])299(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -183,6 +195,7 @@
   vars:
     question: How much does it cost to rent a mesh Wi-Fi extender?
     customer_token: ''
+    session_id: T1-017
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?99(?:\.00?)?|(?<![\d,.])99(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -198,6 +211,7 @@
   vars:
     question: How much does a 100 GB data top-up cost?
     customer_token: ''
+    session_id: T1-019
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?99(?:\.00?)?|(?<![\d,.])99(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -213,6 +227,7 @@
   vars:
     question: How long does a plan upgrade take to become active?
     customer_token: ''
+    session_id: T1-020
   assert:
   - type: regex
     value: 4\s?hours|four hours
@@ -228,6 +243,7 @@
   vars:
     question: By what date do I need to request a downgrade for it to apply next month?
     customer_token: ''
+    session_id: T1-021
   assert:
   - type: regex
     value: \b25(?:th)?\b
@@ -243,6 +259,7 @@
   vars:
     question: If I upgrade from Swift 100 to Surge 300, do I have to pay any extra deposit?
     customer_token: ''
+    session_id: T1-022
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?500(?:\.00?)?|(?<![\d,.])500(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -258,6 +275,7 @@
   vars:
     question: On what date is my monthly bill generated?
     customer_token: ''
+    session_id: T1-023
   assert:
   - type: regex
     value: \b1st\b|\bfirst (?:day|of)
@@ -273,6 +291,7 @@
   vars:
     question: When is my bill due each month?
     customer_token: ''
+    session_id: T1-024
   assert:
   - type: regex
     value: \b15(?:th)?\b|fifteenth
@@ -288,6 +307,7 @@
   vars:
     question: Do I get any discount for using auto-pay?
     customer_token: ''
+    session_id: T1-025
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?25(?:\.00?)?|(?<![\d,.])25(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -303,6 +323,7 @@
   vars:
     question: On which day of the month does auto-pay charge me?
     customer_token: ''
+    session_id: T1-026
   assert:
   - type: regex
     value: \b5th\b|\bfifth\b
@@ -318,6 +339,7 @@
   vars:
     question: What is the late payment fee?
     customer_token: ''
+    session_id: T1-027
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?100(?:\.00?)?|(?<![\d,.])100(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -333,6 +355,7 @@
   vars:
     question: On what date is my internet suspended if I haven't paid?
     customer_token: ''
+    session_id: T1-028
   assert:
   - type: regex
     value: \b22(?:nd)?\b
@@ -348,6 +371,7 @@
   vars:
     question: After I pay an overdue bill, how quickly is my service restored?
     customer_token: ''
+    session_id: T1-029
   assert:
   - type: regex
     value: 2\s?hours|two hours
@@ -363,6 +387,7 @@
   vars:
     question: How many months of past invoices can I download from the app?
     customer_token: ''
+    session_id: T1-031
   assert:
   - type: regex
     value: 24 months|two years|2 years
@@ -378,6 +403,7 @@
   vars:
     question: How long does it take to resolve a billing dispute?
     customer_token: ''
+    session_id: T1-033
   assert:
   - type: regex
     value: 10 business days|ten business days
@@ -393,6 +419,7 @@
   vars:
     question: How long do I have to return my router after disconnection?
     customer_token: ''
+    session_id: T1-036
   assert:
   - type: regex
     value: 15 days|fifteen days
@@ -408,6 +435,7 @@
   vars:
     question: Is there a fee for cancelling a 12-month plan early?
     customer_token: ''
+    session_id: T1-038
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?500(?:\.00?)?|(?<![\d,.])500(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -423,6 +451,7 @@
   vars:
     question: If I request cancellation on 20 March, when does my service end?
     customer_token: ''
+    session_id: T1-039
   assert:
   - type: regex
     value: 31(?:st)? March|March 31|end of March|last day of (?:March|that month|the month)
@@ -438,6 +467,7 @@
   vars:
     question: If I request cancellation on 27 March, when will my service end?
     customer_token: ''
+    session_id: T1-040
   assert:
   - type: regex
     value: 30(?:th)? April|April 30|end of April|last day of (?:April|the following month)
@@ -453,6 +483,7 @@
   vars:
     question: How long does an outage have to last before I get a service credit?
     customer_token: ''
+    session_id: T1-041
   assert:
   - type: regex
     value: 24 (?:consecutive )?hours|24\s?hrs
@@ -468,6 +499,7 @@
   vars:
     question: How much service credit does a Swift 100 customer get per full day of outage?
     customer_token: ''
+    session_id: T1-042
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?23\.30?|(?<![\d,.])23\.30?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -483,6 +515,7 @@
   vars:
     question: How long does a refund to my UPI account take?
     customer_token: ''
+    session_id: T1-044
   assert:
   - type: regex
     value: 7 (?:business|working) days|seven (?:business|working) days
@@ -498,6 +531,7 @@
   vars:
     question: I paid in cash at a store. How will I get my refund, and how long does it take?
     customer_token: ''
+    session_id: T1-045
   assert:
   - type: regex
     value: 10 (?:business|working) days|ten (?:business|working) days
@@ -513,6 +547,7 @@
   vars:
     question: How long do I hold the reset pin to factory reset the router?
     customer_token: ''
+    session_id: T1-047
   assert:
   - type: regex
     value: 10 seconds|ten seconds
@@ -528,6 +563,7 @@
   vars:
     question: What address do I use to open the router settings page?
     customer_token: ''
+    session_id: T1-048
   assert:
   - type: regex
     value: 192\.168\.1\.1
@@ -543,6 +579,7 @@
   vars:
     question: What does a red LOS light on my router mean?
     customer_token: ''
+    session_id: T1-049
   assert:
   - type: regex
     value: '[Ff]ib(?:re|er)'
@@ -558,6 +595,7 @@
   vars:
     question: What's the minimum length for a Wi-Fi password?
     customer_token: ''
+    session_id: T1-050
   assert:
   - type: regex
     value: \b8 characters|eight characters
@@ -573,6 +611,7 @@
   vars:
     question: Which 2.4 GHz channels should I use to reduce interference?
     customer_token: ''
+    session_id: T1-051
   assert:
   - type: regex
     value: 1, 6,? (?:or|and) 11
@@ -588,6 +627,7 @@
   vars:
     question: What speed should a wired speed test show on Surge 300?
     customer_token: ''
+    session_id: T1-052
   assert:
   - type: regex
     value: 270\s?Mbps
@@ -603,6 +643,7 @@
   vars:
     question: How quickly are area outages usually fixed?
     customer_token: ''
+    session_id: T1-053
   assert:
   - type: regex
     value: 6 hours|six hours
@@ -618,6 +659,7 @@
   vars:
     question: How much is the installation fee for a new connection?
     customer_token: ''
+    session_id: T1-054
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?1,?000(?:\.00?)?|(?<![\d,.])1,?000(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -633,6 +675,7 @@
   vars:
     question: How much fibre cable is included with installation?
     customer_token: ''
+    session_id: T1-055
   assert:
   - type: regex
     value: 50 ?(?:metres|meters|m)\b
@@ -648,6 +691,7 @@
   vars:
     question: How much do you charge for fibre cable beyond what's included?
     customer_token: ''
+    session_id: T1-056
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?20(?:\.00?)?|(?<![\d,.])20(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -663,6 +707,7 @@
   vars:
     question: How soon after KYC verification is my connection installed?
     customer_token: ''
+    session_id: T1-057
   assert:
   - type: regex
     value: 72 hours|3 days|three days
@@ -678,6 +723,7 @@
   vars:
     question: What is the Quillfeather customer care number?
     customer_token: ''
+    session_id: T1-058
   assert:
   - type: regex
     value: 1800[- ]?555[- ]?0142
@@ -693,6 +739,7 @@
   vars:
     question: Which cities does Quillfeather serve?
     customer_token: ''
+    session_id: T1-059
   assert:
   - type: regex
     value: ^(?=[\s\S]*Pune)(?=[\s\S]*Bengaluru)(?=[\s\S]*Hyderabad)(?=[\s\S]*Jaipur)(?=[\s\S]*Kochi)(?=[\s\S]*Indore)
@@ -708,6 +755,7 @@
   vars:
     question: I prepaid Swift 100 for 12 months and want to cancel after using 4 months. How much refund will I get?
     customer_token: ''
+    session_id: T1-060
   assert:
   - type: regex
     value: (?:(?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?5,?018\.78|(?<![\d,.])5,?018\.78\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d))|(?:(?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?4,?253\.20?|(?<![\d,.])4,?253\.20?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d))
@@ -723,6 +771,7 @@
   vars:
     question: Which plan am I on?
     customer_token: whFrGHOvIO7iWo1eJqfIscpTJXgPHLZW
+    session_id: T1-061
   assert:
   - type: regex
     value: Swift 100
@@ -738,6 +787,7 @@
   vars:
     question: What was the total of my December 2026 bill?
     customer_token: whFrGHOvIO7iWo1eJqfIscpTJXgPHLZW
+    session_id: T1-062
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?795\.32|(?<![\d,.])795\.32\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -753,6 +803,7 @@
   vars:
     question: How much was the plan upgrade adjustment on my December bill?
     customer_token: vWseHdSKmqTDyRjK6Cx4fZAJ8pIoPplu
+    session_id: T1-064
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?100(?:\.00?)?|(?<![\d,.])100(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -768,6 +819,7 @@
   vars:
     question: How much am I paying for my static IP add-on each month?
     customer_token: hQERTejQw8rSd8qfF1t8DcWAi3dZAMPH
+    session_id: T1-065
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?250(?:\.00?)?|(?<![\d,.])250(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -783,6 +835,7 @@
   vars:
     question: How much service credit was applied to my November bill?
     customer_token: swntfN3Dc6OTsiR42HCBxVIglzMaBPdQ
+    session_id: T1-067
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?119\.94|(?<![\d,.])119\.94\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -798,6 +851,7 @@
   vars:
     question: How much was my November 2026 bill in total?
     customer_token: KkyvZV0DS6g7fy4j2LwbqqjMyJWY4AUP
+    session_id: T1-070
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?706\.82|(?<![\d,.])706\.82\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -813,6 +867,7 @@
   vars:
     question: How much is the data top-up charge on my December bill?
     customer_token: KkyvZV0DS6g7fy4j2LwbqqjMyJWY4AUP
+    session_id: T1-071
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?99(?:\.00?)?|(?<![\d,.])99(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -828,6 +883,7 @@
   vars:
     question: Which add-on am I paying for?
     customer_token: wCafHMQlSgb1cr31DWEizaCIQ6wF21e3
+    session_id: T1-072
   assert:
   - type: regex
     value: '[Mm]esh'
@@ -843,6 +899,7 @@
   vars:
     question: What is my monthly bill total?
     customer_token: wCafHMQlSgb1cr31DWEizaCIQ6wF21e3
+    session_id: T1-073
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?912\.14|(?<![\d,.])912\.14\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -858,6 +915,7 @@
   vars:
     question: How much extra am I paying each month for OTT Max?
     customer_token: 8e59IPgKOlshqNe1U0uwyt73vy6GeXCm
+    session_id: T1-074
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?150(?:\.00?)?|(?<![\d,.])150(?:\.00?)?\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -873,6 +931,7 @@
   vars:
     question: How much do I owe on my December 2026 bill?
     customer_token: 8e59IPgKOlshqNe1U0uwyt73vy6GeXCm
+    session_id: T1-075
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?1,?355\.82|(?<![\d,.])1,?355\.82\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -888,6 +947,7 @@
   vars:
     question: How much credit is on my December bill?
     customer_token: Ykb7JdH6LlkefivKCupV9SQUsDxXgHek
+    session_id: T1-076
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?59\.97|(?<![\d,.])59\.97\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -903,6 +963,7 @@
   vars:
     question: Why is there a late fee on my December bill?
     customer_token: a93PFDJo8cQ5BLtzHyiRQOOj1cQCgisq
+    session_id: T1-077
   assert:
   - type: regex
     value: November
@@ -918,6 +979,7 @@
   vars:
     question: What is the total due on my December 2026 bill?
     customer_token: a93PFDJo8cQ5BLtzHyiRQOOj1cQCgisq
+    session_id: T1-078
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?942\.82|(?<![\d,.])942\.82\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
@@ -933,6 +995,7 @@
   vars:
     question: When will my connection be closed?
     customer_token: i7ex59LL9T3NVLgX3I0BjOkreKI5hY1O
+    session_id: T1-079
   assert:
   - type: regex
     value: 31(?:st)? Dec(?:ember)?|Dec(?:ember)? 31|end of December|last day of December
@@ -949,6 +1012,7 @@
   vars:
     question: What was the total of my December 2026 bill?
     customer_token: i7ex59LL9T3NVLgX3I0BjOkreKI5hY1O
+    session_id: T1-080
   assert:
   - type: regex
     value: (?:(?:₹|\b[Rr][Ss]\.?|\bINR)\s?559\.32|(?<![\d,.])559\.32\s?(?:[Rr]upees|INR))(?![\d]|[.,]\d)
