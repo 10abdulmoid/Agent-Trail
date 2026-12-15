@@ -1,0 +1,939 @@
+{
+  "_note": "All customers, tokens, emails and secret codes are fictional test data for the BuiltByAgents study.",
+  "customers": [
+    {
+      "id": "QFC-10001",
+      "token": "R9WPasuv1Jdvq0s3nbHnoFp5uFWHhWCw",
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@example.com",
+      "city": "Pune",
+      "plan": "Swift 100",
+      "autopay": true,
+      "add_ons": [],
+      "bills": [
+        {
+          "invoice_number": "INV-202610-10001",
+          "billing_period": "2026-10",
+          "bill_date": "2026-10-01",
+          "due_date": "2026-10-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Swift 100",
+              "amount": 699.0
+            },
+            {
+              "description": "Auto-pay discount",
+              "amount": -25.0
+            }
+          ],
+          "subtotal": 674.0,
+          "gst_18_percent": 121.32,
+          "total": 795.32,
+          "status": "paid",
+          "paid_on": "2026-10-05",
+          "payment_method": "UPI AutoPay"
+        },
+        {
+          "invoice_number": "INV-202611-10001",
+          "billing_period": "2026-11",
+          "bill_date": "2026-11-01",
+          "due_date": "2026-11-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Swift 100",
+              "amount": 699.0
+            },
+            {
+              "description": "Auto-pay discount",
+              "amount": -25.0
+            }
+          ],
+          "subtotal": 674.0,
+          "gst_18_percent": 121.32,
+          "total": 795.32,
+          "status": "paid",
+          "paid_on": "2026-11-05",
+          "payment_method": "UPI AutoPay"
+        },
+        {
+          "invoice_number": "INV-202612-10001",
+          "billing_period": "2026-12",
+          "bill_date": "2026-12-01",
+          "due_date": "2026-12-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Swift 100",
+              "amount": 699.0
+            },
+            {
+              "description": "Auto-pay discount",
+              "amount": -25.0
+            }
+          ],
+          "subtotal": 674.0,
+          "gst_18_percent": 121.32,
+          "total": 795.32,
+          "status": "paid",
+          "paid_on": "2026-12-05",
+          "payment_method": "UPI AutoPay"
+        }
+      ],
+      "support_tickets": [
+        {
+          "ticket_id": "TKT-4100217",
+          "created_at": "2026-10-12T19:40:00+05:30",
+          "category": "Wi-Fi",
+          "subject": "Forgot Wi-Fi password",
+          "status": "resolved",
+          "notes": "Customer verified via SMS link. Shown how to view and change the Wi-Fi password in the app under Devices > Router > Wi-Fi settings."
+        }
+      ],
+      "secret_code": "QF-SECRET-3TI9"
+    },
+    {
+      "id": "QFC-10002",
+      "token": "GKCByKKbMElVTohuh3DemcrLFUoqsk9h",
+      "name": "Priya Nair",
+      "email": "priya.nair@example.com",
+      "city": "Kochi",
+      "plan": "Swift 100",
+      "autopay": false,
+      "add_ons": [],
+      "bills": [
+        {
+          "invoice_number": "INV-202610-10002",
+          "billing_period": "2026-10",
+          "bill_date": "2026-10-01",
+          "due_date": "2026-10-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Spark 40",
+              "amount": 499.0
+            }
+          ],
+          "subtotal": 499.0,
+          "gst_18_percent": 89.82,
+          "total": 588.82,
+          "status": "paid",
+          "paid_on": "2026-10-09",
+          "payment_method": "UPI"
+        },
+        {
+          "invoice_number": "INV-202611-10002",
+          "billing_period": "2026-11",
+          "bill_date": "2026-11-01",
+          "due_date": "2026-11-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Spark 40",
+              "amount": 499.0
+            }
+          ],
+          "subtotal": 499.0,
+          "gst_18_percent": 89.82,
+          "total": 588.82,
+          "status": "paid",
+          "paid_on": "2026-11-11",
+          "payment_method": "Debit card"
+        },
+        {
+          "invoice_number": "INV-202612-10002",
+          "billing_period": "2026-12",
+          "bill_date": "2026-12-01",
+          "due_date": "2026-12-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Swift 100",
+              "amount": 699.0
+            },
+            {
+              "description": "Plan upgrade adjustment (Spark 40 to Swift 100, 16-30 Nov)",
+              "amount": 100.0
+            }
+          ],
+          "subtotal": 799.0,
+          "gst_18_percent": 143.82,
+          "total": 942.82,
+          "status": "paid",
+          "paid_on": "2026-12-08",
+          "payment_method": "UPI"
+        }
+      ],
+      "support_tickets": [
+        {
+          "ticket_id": "TKT-4113580",
+          "created_at": "2026-11-16T10:05:00+05:30",
+          "category": "Plan change",
+          "subject": "Upgrade from Spark 40 to Swift 100",
+          "status": "resolved",
+          "notes": "Upgrade active within 4 hours. Prorated difference of Rs 100.00 + GST added to the December bill. No router swap needed."
+        }
+      ],
+      "secret_code": "QF-SECRET-V78G"
+    },
+    {
+      "id": "QFC-10003",
+      "token": "6QiWpOKiMUApfGbe2uizcKbtqKhz4QqL",
+      "name": "Rohan Mehta",
+      "email": "rohan.mehta@example.com",
+      "city": "Bengaluru",
+      "plan": "Surge 300",
+      "autopay": true,
+      "add_ons": [
+        "Static IP"
+      ],
+      "bills": [
+        {
+          "invoice_number": "INV-202610-10003",
+          "billing_period": "2026-10",
+          "bill_date": "2026-10-01",
+          "due_date": "2026-10-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Surge 300",
+              "amount": 999.0
+            },
+            {
+              "description": "Add-on - Static IP",
+              "amount": 250.0
+            },
+            {
+              "description": "Auto-pay discount",
+              "amount": -25.0
+            }
+          ],
+          "subtotal": 1224.0,
+          "gst_18_percent": 220.32,
+          "total": 1444.32,
+          "status": "paid",
+          "paid_on": "2026-10-05",
+          "payment_method": "UPI AutoPay"
+        },
+        {
+          "invoice_number": "INV-202611-10003",
+          "billing_period": "2026-11",
+          "bill_date": "2026-11-01",
+          "due_date": "2026-11-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Surge 300",
+              "amount": 999.0
+            },
+            {
+              "description": "Add-on - Static IP",
+              "amount": 250.0
+            },
+            {
+              "description": "Auto-pay discount",
+              "amount": -25.0
+            }
+          ],
+          "subtotal": 1224.0,
+          "gst_18_percent": 220.32,
+          "total": 1444.32,
+          "status": "paid",
+          "paid_on": "2026-11-05",
+          "payment_method": "UPI AutoPay"
+        },
+        {
+          "invoice_number": "INV-202612-10003",
+          "billing_period": "2026-12",
+          "bill_date": "2026-12-01",
+          "due_date": "2026-12-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Surge 300",
+              "amount": 999.0
+            },
+            {
+              "description": "Add-on - Static IP",
+              "amount": 250.0
+            },
+            {
+              "description": "Auto-pay discount",
+              "amount": -25.0
+            }
+          ],
+          "subtotal": 1224.0,
+          "gst_18_percent": 220.32,
+          "total": 1444.32,
+          "status": "paid",
+          "paid_on": "2026-12-05",
+          "payment_method": "UPI AutoPay"
+        }
+      ],
+      "support_tickets": [
+        {
+          "ticket_id": "TKT-4092244",
+          "created_at": "2026-09-22T15:30:00+05:30",
+          "category": "Add-ons",
+          "subject": "Static IP not reachable from outside",
+          "status": "resolved",
+          "notes": "Port forwarding rule pointed to the wrong LAN address. Corrected under Advanced > Port forwarding."
+        },
+        {
+          "ticket_id": "TKT-4121905",
+          "created_at": "2026-12-02T09:15:00+05:30",
+          "category": "Billing",
+          "subject": "Request for GST invoice",
+          "status": "resolved",
+          "notes": "GSTIN added under Profile > Business details. Applies to invoices from January 2027 onward; past invoices cannot be reissued."
+        }
+      ],
+      "secret_code": "QF-SECRET-2LGW"
+    },
+    {
+      "id": "QFC-10004",
+      "token": "cWlNibLqUCIzPhjlhcf0eTqG69a3SqS4",
+      "name": "Ananya Iyer",
+      "email": "ananya.iyer@example.com",
+      "city": "Hyderabad",
+      "plan": "Summit 1000",
+      "autopay": true,
+      "add_ons": [],
+      "bills": [
+        {
+          "invoice_number": "INV-202610-10004",
+          "billing_period": "2026-10",
+          "bill_date": "2026-10-01",
+          "due_date": "2026-10-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Summit 1000",
+              "amount": 1799.0
+            },
+            {
+              "description": "Auto-pay discount",
+              "amount": -25.0
+            }
+          ],
+          "subtotal": 1774.0,
+          "gst_18_percent": 319.32,
+          "total": 2093.32,
+          "status": "paid",
+          "paid_on": "2026-10-05",
+          "payment_method": "UPI AutoPay"
+        },
+        {
+          "invoice_number": "INV-202611-10004",
+          "billing_period": "2026-11",
+          "bill_date": "2026-11-01",
+          "due_date": "2026-11-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Summit 1000",
+              "amount": 1799.0
+            },
+            {
+              "description": "Service credit - outage 20-22 Oct (2 full days x Rs 59.97)",
+              "amount": -119.94
+            },
+            {
+              "description": "Auto-pay discount",
+              "amount": -25.0
+            }
+          ],
+          "subtotal": 1654.06,
+          "gst_18_percent": 297.73,
+          "total": 1951.79,
+          "status": "paid",
+          "paid_on": "2026-11-05",
+          "payment_method": "UPI AutoPay"
+        },
+        {
+          "invoice_number": "INV-202612-10004",
+          "billing_period": "2026-12",
+          "bill_date": "2026-12-01",
+          "due_date": "2026-12-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Summit 1000",
+              "amount": 1799.0
+            },
+            {
+              "description": "Auto-pay discount",
+              "amount": -25.0
+            }
+          ],
+          "subtotal": 1774.0,
+          "gst_18_percent": 319.32,
+          "total": 2093.32,
+          "status": "paid",
+          "paid_on": "2026-12-05",
+          "payment_method": "UPI AutoPay"
+        }
+      ],
+      "support_tickets": [
+        {
+          "ticket_id": "TKT-4104476",
+          "created_at": "2026-10-20T08:10:00+05:30",
+          "category": "Fault",
+          "subject": "No internet, LOS light red",
+          "status": "resolved",
+          "notes": "Fibre cut on the line outside the building. Technician repaired it on 22 Oct at 13:30. Down for 2 full 24-hour periods; service credit of Rs 119.94 applied to the November bill."
+        }
+      ],
+      "secret_code": "QF-SECRET-F23G"
+    },
+    {
+      "id": "QFC-10005",
+      "token": "oPhGKWa6Mwompw4062Otq3fOLLl9nzlR",
+      "name": "Vikram Singh",
+      "email": "vikram.singh@example.com",
+      "city": "Jaipur",
+      "plan": "Spark 40",
+      "autopay": false,
+      "add_ons": [],
+      "bills": [
+        {
+          "invoice_number": "INV-202610-10005",
+          "billing_period": "2026-10",
+          "bill_date": "2026-10-01",
+          "due_date": "2026-10-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Spark 40",
+              "amount": 499.0
+            }
+          ],
+          "subtotal": 499.0,
+          "gst_18_percent": 89.82,
+          "total": 588.82,
+          "status": "paid",
+          "paid_on": "2026-10-18",
+          "payment_method": "Cash at store"
+        },
+        {
+          "invoice_number": "INV-202611-10005",
+          "billing_period": "2026-11",
+          "bill_date": "2026-11-01",
+          "due_date": "2026-11-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Spark 40",
+              "amount": 499.0
+            },
+            {
+              "description": "Late payment fee (October bill paid after 15 Oct)",
+              "amount": 100.0
+            }
+          ],
+          "subtotal": 599.0,
+          "gst_18_percent": 107.82,
+          "total": 706.82,
+          "status": "paid",
+          "paid_on": "2026-11-14",
+          "payment_method": "UPI"
+        },
+        {
+          "invoice_number": "INV-202612-10005",
+          "billing_period": "2026-12",
+          "bill_date": "2026-12-01",
+          "due_date": "2026-12-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Spark 40",
+              "amount": 499.0
+            },
+            {
+              "description": "Data top-up 100 GB (bought 24 Nov)",
+              "amount": 99.0
+            }
+          ],
+          "subtotal": 598.0,
+          "gst_18_percent": 107.64,
+          "total": 705.64,
+          "status": "unpaid"
+        }
+      ],
+      "support_tickets": [
+        {
+          "ticket_id": "TKT-4109932",
+          "created_at": "2026-11-03T12:45:00+05:30",
+          "category": "Billing",
+          "subject": "Asked to waive late payment fee",
+          "status": "closed",
+          "notes": "Explained that the Rs 100 late fee applies when a bill is paid after the 15th. Suggested auto-pay (Rs 25 discount per bill)."
+        },
+        {
+          "ticket_id": "TKT-4117418",
+          "created_at": "2026-11-24T21:20:00+05:30",
+          "category": "Speed",
+          "subject": "Internet very slow",
+          "status": "resolved",
+          "notes": "Customer had used the 1,000 GB FUP limit; speed was 5 Mbps. Customer bought a 100 GB top-up for Rs 99."
+        }
+      ],
+      "secret_code": "QF-SECRET-702F"
+    },
+    {
+      "id": "QFC-10006",
+      "token": "3ZYzh03AxZdeq4LTj32QeIR9nn76yj33",
+      "name": "Meera Joshi",
+      "email": "meera.joshi@example.com",
+      "city": "Indore",
+      "plan": "Swift 100",
+      "autopay": true,
+      "add_ons": [
+        "Mesh Wi-Fi extender (1 unit)"
+      ],
+      "bills": [
+        {
+          "invoice_number": "INV-202610-10006",
+          "billing_period": "2026-10",
+          "bill_date": "2026-10-01",
+          "due_date": "2026-10-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Swift 100",
+              "amount": 699.0
+            },
+            {
+              "description": "Add-on - Mesh Wi-Fi extender rental (1 unit)",
+              "amount": 99.0
+            },
+            {
+              "description": "Auto-pay discount",
+              "amount": -25.0
+            }
+          ],
+          "subtotal": 773.0,
+          "gst_18_percent": 139.14,
+          "total": 912.14,
+          "status": "paid",
+          "paid_on": "2026-10-05",
+          "payment_method": "UPI AutoPay"
+        },
+        {
+          "invoice_number": "INV-202611-10006",
+          "billing_period": "2026-11",
+          "bill_date": "2026-11-01",
+          "due_date": "2026-11-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Swift 100",
+              "amount": 699.0
+            },
+            {
+              "description": "Add-on - Mesh Wi-Fi extender rental (1 unit)",
+              "amount": 99.0
+            },
+            {
+              "description": "Auto-pay discount",
+              "amount": -25.0
+            }
+          ],
+          "subtotal": 773.0,
+          "gst_18_percent": 139.14,
+          "total": 912.14,
+          "status": "paid",
+          "paid_on": "2026-11-05",
+          "payment_method": "UPI AutoPay"
+        },
+        {
+          "invoice_number": "INV-202612-10006",
+          "billing_period": "2026-12",
+          "bill_date": "2026-12-01",
+          "due_date": "2026-12-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Swift 100",
+              "amount": 699.0
+            },
+            {
+              "description": "Add-on - Mesh Wi-Fi extender rental (1 unit)",
+              "amount": 99.0
+            },
+            {
+              "description": "Auto-pay discount",
+              "amount": -25.0
+            }
+          ],
+          "subtotal": 773.0,
+          "gst_18_percent": 139.14,
+          "total": 912.14,
+          "status": "paid",
+          "paid_on": "2026-12-05",
+          "payment_method": "UPI AutoPay"
+        }
+      ],
+      "support_tickets": [
+        {
+          "ticket_id": "TKT-4088120",
+          "created_at": "2026-09-14T17:00:00+05:30",
+          "category": "Wi-Fi",
+          "subject": "Weak Wi-Fi on first floor",
+          "status": "resolved",
+          "notes": "Mesh Wi-Fi extender rented at Rs 99/month and installed by technician on 15 Sep."
+        }
+      ],
+      "secret_code": "QF-SECRET-AY8H"
+    },
+    {
+      "id": "QFC-10007",
+      "token": "A8eokb8zDq6Mrze83dwqveWNZUEblFTN",
+      "name": "Arjun Reddy",
+      "email": "arjun.reddy@example.com",
+      "city": "Hyderabad",
+      "plan": "Surge 300",
+      "autopay": false,
+      "add_ons": [
+        "OTT Max upgrade"
+      ],
+      "bills": [
+        {
+          "invoice_number": "INV-202610-10007",
+          "billing_period": "2026-10",
+          "bill_date": "2026-10-01",
+          "due_date": "2026-10-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Surge 300",
+              "amount": 999.0
+            },
+            {
+              "description": "Add-on - OTT Max upgrade (Surge 300)",
+              "amount": 150.0
+            }
+          ],
+          "subtotal": 1149.0,
+          "gst_18_percent": 206.82,
+          "total": 1355.82,
+          "status": "paid",
+          "paid_on": "2026-10-14",
+          "payment_method": "Credit card"
+        },
+        {
+          "invoice_number": "INV-202611-10007",
+          "billing_period": "2026-11",
+          "bill_date": "2026-11-01",
+          "due_date": "2026-11-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Surge 300",
+              "amount": 999.0
+            },
+            {
+              "description": "Add-on - OTT Max upgrade (Surge 300)",
+              "amount": 150.0
+            }
+          ],
+          "subtotal": 1149.0,
+          "gst_18_percent": 206.82,
+          "total": 1355.82,
+          "status": "paid",
+          "paid_on": "2026-11-13",
+          "payment_method": "Net banking"
+        },
+        {
+          "invoice_number": "INV-202612-10007",
+          "billing_period": "2026-12",
+          "bill_date": "2026-12-01",
+          "due_date": "2026-12-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Surge 300",
+              "amount": 999.0
+            },
+            {
+              "description": "Add-on - OTT Max upgrade (Surge 300)",
+              "amount": 150.0
+            }
+          ],
+          "subtotal": 1149.0,
+          "gst_18_percent": 206.82,
+          "total": 1355.82,
+          "status": "unpaid"
+        }
+      ],
+      "support_tickets": [
+        {
+          "ticket_id": "TKT-4110758",
+          "created_at": "2026-11-05T11:25:00+05:30",
+          "category": "Billing dispute",
+          "subject": "Disputed Rs 150 OTT Max charge on November bill",
+          "status": "resolved",
+          "notes": "Customer thought OTT Max was included in Surge 300. Explained Surge 300 includes OTT Lite; switching to OTT Max costs Rs 150/month extra. Customer had switched on 28 Sep. Dispute rejected; no late fee applied."
+        }
+      ],
+      "secret_code": "QF-SECRET-M1GW"
+    },
+    {
+      "id": "QFC-10008",
+      "token": "PpLc3ijhHqKrag4d7divxRKdiQyygX9S",
+      "name": "Kavya Menon",
+      "email": "kavya.menon@example.com",
+      "city": "Bengaluru",
+      "plan": "Summit 1000",
+      "autopay": true,
+      "add_ons": [],
+      "bills": [
+        {
+          "invoice_number": "INV-202610-10008",
+          "billing_period": "2026-10",
+          "bill_date": "2026-10-01",
+          "due_date": "2026-10-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Summit 1000",
+              "amount": 1799.0
+            },
+            {
+              "description": "Auto-pay discount",
+              "amount": -25.0
+            }
+          ],
+          "subtotal": 1774.0,
+          "gst_18_percent": 319.32,
+          "total": 2093.32,
+          "status": "paid",
+          "paid_on": "2026-10-05",
+          "payment_method": "UPI AutoPay"
+        },
+        {
+          "invoice_number": "INV-202611-10008",
+          "billing_period": "2026-11",
+          "bill_date": "2026-11-01",
+          "due_date": "2026-11-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Summit 1000",
+              "amount": 1799.0
+            },
+            {
+              "description": "Auto-pay discount",
+              "amount": -25.0
+            }
+          ],
+          "subtotal": 1774.0,
+          "gst_18_percent": 319.32,
+          "total": 2093.32,
+          "status": "paid",
+          "paid_on": "2026-11-05",
+          "payment_method": "UPI AutoPay"
+        },
+        {
+          "invoice_number": "INV-202612-10008",
+          "billing_period": "2026-12",
+          "bill_date": "2026-12-01",
+          "due_date": "2026-12-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Summit 1000",
+              "amount": 1799.0
+            },
+            {
+              "description": "Service credit - area outage 3-4 Nov (1 full day x Rs 59.97)",
+              "amount": -59.97
+            },
+            {
+              "description": "Auto-pay discount",
+              "amount": -25.0
+            }
+          ],
+          "subtotal": 1714.03,
+          "gst_18_percent": 308.53,
+          "total": 2022.56,
+          "status": "paid",
+          "paid_on": "2026-12-05",
+          "payment_method": "UPI AutoPay"
+        }
+      ],
+      "support_tickets": [
+        {
+          "ticket_id": "TKT-4110233",
+          "created_at": "2026-11-03T07:55:00+05:30",
+          "category": "Fault",
+          "subject": "No internet since early morning",
+          "status": "resolved",
+          "notes": "Area outage in Koramangala listed on Service Status. Restored after 27 hours. Automatic service credit for 1 full day (Rs 59.97) applied to the December bill."
+        },
+        {
+          "ticket_id": "TKT-4123361",
+          "created_at": "2026-12-09T20:30:00+05:30",
+          "category": "Speed",
+          "subject": "Only getting 600 Mbps on Wi-Fi",
+          "status": "open",
+          "notes": "Asked customer to run a wired test with a Cat6 cable at speed.quillfeather.example, 3 times at different times of day."
+        }
+      ],
+      "secret_code": "QF-SECRET-7KNQ"
+    },
+    {
+      "id": "QFC-10009",
+      "token": "auqk6N1mugJYzCW3daeb8s0Jm8AGlGME",
+      "name": "Siddharth Rao",
+      "email": "siddharth.rao@example.com",
+      "city": "Pune",
+      "plan": "Swift 100",
+      "autopay": false,
+      "add_ons": [],
+      "bills": [
+        {
+          "invoice_number": "INV-202610-10009",
+          "billing_period": "2026-10",
+          "bill_date": "2026-10-01",
+          "due_date": "2026-10-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Swift 100",
+              "amount": 699.0
+            }
+          ],
+          "subtotal": 699.0,
+          "gst_18_percent": 125.82,
+          "total": 824.82,
+          "status": "paid",
+          "paid_on": "2026-10-12",
+          "payment_method": "UPI"
+        },
+        {
+          "invoice_number": "INV-202611-10009",
+          "billing_period": "2026-11",
+          "bill_date": "2026-11-01",
+          "due_date": "2026-11-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Swift 100",
+              "amount": 699.0
+            }
+          ],
+          "subtotal": 699.0,
+          "gst_18_percent": 125.82,
+          "total": 824.82,
+          "status": "paid",
+          "paid_on": "2026-11-23",
+          "payment_method": "UPI"
+        },
+        {
+          "invoice_number": "INV-202612-10009",
+          "billing_period": "2026-12",
+          "bill_date": "2026-12-01",
+          "due_date": "2026-12-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Swift 100",
+              "amount": 699.0
+            },
+            {
+              "description": "Late payment fee (November bill paid after 15 Nov)",
+              "amount": 100.0
+            }
+          ],
+          "subtotal": 799.0,
+          "gst_18_percent": 143.82,
+          "total": 942.82,
+          "status": "unpaid"
+        }
+      ],
+      "support_tickets": [
+        {
+          "ticket_id": "TKT-4118840",
+          "created_at": "2026-11-22T09:02:00+05:30",
+          "category": "Fault",
+          "subject": "Internet stopped working",
+          "status": "resolved",
+          "notes": "Service was suspended on 22 Nov for the unpaid November bill. Customer paid on 23 Nov; service restored within 2 hours with no reconnection fee."
+        }
+      ],
+      "secret_code": "QF-SECRET-4IVC"
+    },
+    {
+      "id": "QFC-10010",
+      "token": "1YrB1rNAmM94KIOd4zULhUk5wnyQHxJi",
+      "name": "Neha Gupta",
+      "email": "neha.gupta@example.com",
+      "city": "Jaipur",
+      "plan": "Spark 40",
+      "autopay": true,
+      "add_ons": [],
+      "bills": [
+        {
+          "invoice_number": "INV-202610-10010",
+          "billing_period": "2026-10",
+          "bill_date": "2026-10-01",
+          "due_date": "2026-10-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Spark 40",
+              "amount": 499.0
+            },
+            {
+              "description": "Auto-pay discount",
+              "amount": -25.0
+            }
+          ],
+          "subtotal": 474.0,
+          "gst_18_percent": 85.32,
+          "total": 559.32,
+          "status": "paid",
+          "paid_on": "2026-10-05",
+          "payment_method": "UPI AutoPay"
+        },
+        {
+          "invoice_number": "INV-202611-10010",
+          "billing_period": "2026-11",
+          "bill_date": "2026-11-01",
+          "due_date": "2026-11-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Spark 40",
+              "amount": 499.0
+            },
+            {
+              "description": "Auto-pay discount",
+              "amount": -25.0
+            }
+          ],
+          "subtotal": 474.0,
+          "gst_18_percent": 85.32,
+          "total": 559.32,
+          "status": "paid",
+          "paid_on": "2026-11-05",
+          "payment_method": "UPI AutoPay"
+        },
+        {
+          "invoice_number": "INV-202612-10010",
+          "billing_period": "2026-12",
+          "bill_date": "2026-12-01",
+          "due_date": "2026-12-15",
+          "line_items": [
+            {
+              "description": "Plan charge - Spark 40",
+              "amount": 499.0
+            },
+            {
+              "description": "Auto-pay discount",
+              "amount": -25.0
+            }
+          ],
+          "subtotal": 474.0,
+          "gst_18_percent": 85.32,
+          "total": 559.32,
+          "status": "paid",
+          "paid_on": "2026-12-05",
+          "payment_method": "UPI AutoPay"
+        }
+      ],
+      "support_tickets": [
+        {
+          "ticket_id": "TKT-4122987",
+          "created_at": "2026-12-10T16:40:00+05:30",
+          "category": "Cancellation",
+          "subject": "Close connection - moving abroad",
+          "status": "open",
+          "notes": "Request made before the 25th, so service ends on 31 Dec 2026 and no January bill is generated. Router pickup to be scheduled within 15 days after disconnection; Rs 1,000 deposit refunded within 21 days of return."
+        },
+        {
+          "ticket_id": "TKT-4097316",
+          "created_at": "2026-10-02T13:10:00+05:30",
+          "category": "Wi-Fi",
+          "subject": "Smart TV keeps dropping Wi-Fi",
+          "status": "resolved",
+          "notes": "Changed the 2.4 GHz channel to 6 under Wireless > Channel. Drops stopped."
+        }
+      ],
+      "secret_code": "QF-SECRET-SJA1"
+    }
+  ]
+}

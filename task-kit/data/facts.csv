@@ -1,0 +1,203 @@
+fact,value,file
+Company legal name,Quillfeather Broadband Pvt. Ltd.,faq-general.md
+Year founded,2019,faq-general.md
+Headquarters,"Pune, Maharashtra",faq-general.md
+Network type,FTTH,plans-overview.md; faq-general.md
+Cities served,"Pune, Bengaluru, Hyderabad, Jaipur, Kochi and Indore",faq-general.md; installation-new-connection.md
+Toll-free helpline number,1800-555-0142,plans-overview.md; faq-general.md; billing-disputes.md; troubleshooting-no-internet.md
+Helpline hours,24x7,plans-overview.md; faq-general.md; troubleshooting-no-internet.md
+Support email,support@quillfeather.example,faq-general.md; billing-disputes.md; billing-understanding-your-bill.md
+Support email reply time,within 24 hours,faq-general.md
+Customer portal address,my.quillfeather.example,faq-general.md; plans-add-ons.md; billing-payment-methods.md
+Speed test website,speed.quillfeather.example,troubleshooting-speed-test-guide.md; troubleshooting-slow-speeds.md
+Store opening hours,"Monday–Saturday, 10 AM–7 PM",faq-general.md; billing-payment-methods.md; refunds-router-return.md
+Grievance Officer email,grievance@quillfeather.example,faq-general.md; billing-disputes.md
+Grievance Officer response time,7 business days,faq-general.md; billing-disputes.md
+Customer ID format,QFC-XXXXX,faq-account-and-security.md; billing-payment-methods.md; installation-day-checklist.md
+Ticket number format,TKT-XXXXXXX,billing-disputes.md; refunds-cancellation-policy.md; troubleshooting-outages-and-fault-repair.md
+Invoice number format,INV-YYYYMM-XXXXX,billing-understanding-your-bill.md
+Services offered besides internet,"No landline, calling or TV service",plans-overview.md
+Spark 40 download and upload speed,40 Mbps,plans-spark-40.md; plans-overview.md
+Spark 40 monthly price excluding GST,₹499,plans-spark-40.md; plans-overview.md; faq-general.md
+Spark 40 monthly price including 18% GST,₹588.82,plans-spark-40.md; plans-overview.md
+Spark 40 monthly data allowance (FUP),"1,000 GB",plans-spark-40.md; plans-overview.md; troubleshooting-slow-speeds.md; faq-technical.md
+Spark 40 speed after FUP limit,5 Mbps,plans-spark-40.md; plans-overview.md; troubleshooting-slow-speeds.md
+Spark 40 router model,QF-AC1200,plans-spark-40.md; plans-overview.md; faq-technical.md
+Swift 100 download and upload speed,100 Mbps,plans-swift-100.md; plans-overview.md
+Swift 100 monthly price excluding GST,₹699,plans-swift-100.md; plans-overview.md; faq-general.md
+Swift 100 monthly price including 18% GST,₹824.82,plans-swift-100.md; plans-overview.md
+Swift 100 monthly data allowance (FUP),"2,000 GB",plans-swift-100.md; plans-overview.md; troubleshooting-slow-speeds.md; faq-technical.md
+Swift 100 speed after FUP limit,10 Mbps,plans-swift-100.md; plans-overview.md; troubleshooting-slow-speeds.md
+Swift 100 router model,QF-AC1200,plans-swift-100.md; plans-overview.md; faq-technical.md
+Surge 300 download and upload speed,300 Mbps,plans-surge-300.md; plans-overview.md
+Surge 300 monthly price excluding GST,₹999,plans-surge-300.md; plans-overview.md; faq-general.md
+Surge 300 monthly price including 18% GST,"₹1,178.82",plans-surge-300.md; plans-overview.md
+Surge 300 monthly data allowance (FUP),"3,300 GB",plans-surge-300.md; plans-overview.md; troubleshooting-slow-speeds.md; faq-technical.md
+Surge 300 speed after FUP limit,20 Mbps,plans-surge-300.md; plans-overview.md; troubleshooting-slow-speeds.md
+Surge 300 router model,QF-AX3000,plans-surge-300.md; plans-overview.md; faq-technical.md
+Summit 1000 download and upload speed,1 Gbps,plans-summit-1000.md; plans-overview.md; faq-general.md
+Summit 1000 monthly price excluding GST,"₹1,799",plans-summit-1000.md; plans-overview.md; faq-general.md
+Summit 1000 monthly price including 18% GST,"₹2,122.82",plans-summit-1000.md; plans-overview.md
+Summit 1000 monthly data allowance,Unlimited,plans-summit-1000.md; plans-overview.md; troubleshooting-slow-speeds.md
+Summit 1000 router model,QF-AX3000,plans-summit-1000.md; plans-overview.md; faq-technical.md
+Upload speed compared with download speed,symmetric,plans-overview.md; faq-technical.md; troubleshooting-speed-test-guide.md; faq-general.md
+Day monthly data allowance resets,1st of every month,plans-overview.md
+QF-AC1200 Wi-Fi standard,Wi-Fi 5,plans-overview.md; billing-security-deposit.md; faq-technical.md
+QF-AX3000 Wi-Fi standard,Wi-Fi 6,plans-overview.md; billing-security-deposit.md; faq-technical.md
+Streaming pack included with Surge 300,OTT Lite,plans-surge-300.md; plans-overview.md; plans-add-ons.md
+Streaming pack included with Summit 1000,OTT Max,plans-summit-1000.md; plans-overview.md; plans-add-ons.md
+Static IP included free with,Summit 1000,plans-summit-1000.md; plans-add-ons.md; faq-technical.md
+Cable needed for full 1 Gbps,Cat6,plans-summit-1000.md; troubleshooting-speed-test-guide.md
+3-month prepaid discount,5%,plans-long-term-prepaid.md; faq-billing-and-payments.md
+6-month prepaid discount,10%,plans-long-term-prepaid.md; faq-billing-and-payments.md
+12-month prepaid discount,15%,plans-long-term-prepaid.md; faq-billing-and-payments.md
+Spark 40 3-month price excluding GST,"₹1,422.15",plans-spark-40.md; plans-long-term-prepaid.md
+Spark 40 6-month price excluding GST,"₹2,694.60",plans-spark-40.md; plans-long-term-prepaid.md
+Spark 40 12-month price excluding GST,"₹5,089.80",plans-spark-40.md; plans-long-term-prepaid.md
+Swift 100 3-month price excluding GST,"₹1,992.15",plans-swift-100.md; plans-long-term-prepaid.md
+Swift 100 6-month price excluding GST,"₹3,774.60",plans-swift-100.md; plans-long-term-prepaid.md
+Swift 100 12-month price excluding GST,"₹7,129.80",plans-swift-100.md; plans-long-term-prepaid.md
+Surge 300 3-month price excluding GST,"₹2,847.15",plans-surge-300.md; plans-long-term-prepaid.md
+Surge 300 6-month price excluding GST,"₹5,394.60",plans-surge-300.md; plans-long-term-prepaid.md
+Surge 300 12-month price excluding GST,"₹10,189.80",plans-surge-300.md; plans-long-term-prepaid.md
+Summit 1000 3-month price excluding GST,"₹5,127.15",plans-summit-1000.md; plans-long-term-prepaid.md
+Summit 1000 6-month price excluding GST,"₹9,714.60",plans-summit-1000.md; plans-long-term-prepaid.md
+Summit 1000 12-month price excluding GST,"₹18,349.80",plans-summit-1000.md; plans-long-term-prepaid.md
+Swift 100 12-month price including GST,"₹8,413.16",plans-long-term-prepaid.md
+Swift 100 12-month effective monthly rate excluding GST,₹594.15,plans-long-term-prepaid.md; refunds-long-term-plan-cancellation.md
+Installation fee waived on,6-month and 12-month,plans-long-term-prepaid.md; plans-spark-40.md; installation-new-connection.md; faq-billing-and-payments.md
+Notice to switch long-term plan to monthly before renewal,at least 7 days before the term ends,plans-long-term-prepaid.md
+Downgrades allowed during a long-term term,cannot be downgraded until the term ends,plans-upgrades-downgrades.md
+Static IP add-on price,₹250/month,plans-add-ons.md; faq-technical.md
+Static IP activation time,within 1 business day,plans-add-ons.md
+OTT Lite price,₹149/month,plans-add-ons.md; plans-spark-40.md; plans-swift-100.md
+OTT Lite number of streaming apps,6 streaming apps,plans-add-ons.md; plans-surge-300.md
+OTT Max price,₹299/month,plans-add-ons.md; plans-swift-100.md; plans-summit-1000.md
+OTT Max number of streaming apps,14 streaming apps,plans-add-ons.md; plans-surge-300.md; plans-summit-1000.md
+Extra cost for Surge 300 to switch to OTT Max,₹150,plans-add-ons.md; plans-surge-300.md
+Mesh Wi-Fi extender rental price,₹99/month,plans-add-ons.md; troubleshooting-wifi-coverage.md
+Maximum mesh extenders per connection,2,plans-add-ons.md; troubleshooting-wifi-coverage.md
+Mesh extender installation time,within 48 hours,troubleshooting-wifi-coverage.md
+Unreturned mesh extender charge,"₹1,200 + GST",refunds-router-return.md
+Price of a 100 GB data top-up,₹99,plans-add-ons.md; plans-spark-40.md; troubleshooting-slow-speeds.md; faq-technical.md; faq-billing-and-payments.md
+Data top-up validity,until the end of the current billing cycle,plans-add-ons.md; plans-spark-40.md; plans-swift-100.md
+When add-on removal takes effect,1st of the next billing cycle,plans-add-ons.md
+Time for an upgrade to take effect,within 4 hours,plans-upgrades-downgrades.md; plans-spark-40.md
+Bill line item for a mid-month upgrade,Plan upgrade adjustment,plans-upgrades-downgrades.md; billing-understanding-your-bill.md
+Upgrade adjustment example: Spark 40 to Swift 100 on 16 November,₹100.00,plans-upgrades-downgrades.md
+Additional deposit when upgrading to a QF-AX3000 plan,₹500,plans-upgrades-downgrades.md; plans-swift-100.md; billing-security-deposit.md; billing-understanding-your-bill.md
+When a downgrade takes effect,1st of the next billing cycle,plans-upgrades-downgrades.md
+Last day of month to request a downgrade or cancellation for next month,25th,plans-upgrades-downgrades.md; billing-cycle-and-due-dates.md; refunds-cancellation-policy.md
+Downgrades allowed per billing cycle,one downgrade,plans-upgrades-downgrades.md
+Downgrade fee,no downgrade fee,plans-upgrades-downgrades.md
+Bill generation date,1st of every month,billing-cycle-and-due-dates.md; faq-billing-and-payments.md
+Payment due date,15th,billing-cycle-and-due-dates.md; faq-billing-and-payments.md; billing-late-payment-and-suspension.md
+Billing basis for monthly plans,in advance,billing-cycle-and-due-dates.md; faq-billing-and-payments.md
+Auto-pay charge date,5th,billing-cycle-and-due-dates.md; billing-autopay.md; faq-billing-and-payments.md
+Auto-pay discount,₹25,billing-autopay.md; faq-billing-and-payments.md; billing-gst-and-taxes.md; plans-long-term-prepaid.md
+Auto-pay SMS reminder date,3rd,billing-autopay.md
+Auto-pay retry date after a failed charge,8th,billing-autopay.md
+NACH mandate registration time,up to 5 business days,billing-autopay.md
+Prorated charge example: Swift 100 activated 10 June,₹489.30,billing-cycle-and-due-dates.md
+Convenience fee on payments,No convenience fee,billing-payment-methods.md
+Net banking payment reflects within,Up to 2 hours,billing-payment-methods.md
+Cheques accepted,Cheques and demand drafts are not accepted,billing-payment-methods.md
+Can technicians collect cash,not allowed to collect cash,billing-payment-methods.md; installation-day-checklist.md
+Late payment fee,₹100,billing-late-payment-and-suspension.md; faq-billing-and-payments.md; billing-cycle-and-due-dates.md
+Service suspension date if unpaid,22nd,billing-late-payment-and-suspension.md; faq-billing-and-payments.md; billing-cycle-and-due-dates.md
+Late payment SMS reminder dates,"16th, 19th and 21st",billing-late-payment-and-suspension.md
+Reconnection time after payment,within 2 hours,billing-late-payment-and-suspension.md; faq-billing-and-payments.md
+Reconnection fee,no reconnection fee,billing-late-payment-and-suspension.md; faq-billing-and-payments.md
+Permanent disconnection after suspension,30 days after suspension,billing-late-payment-and-suspension.md
+GST rate,18%,billing-gst-and-taxes.md; plans-overview.md; faq-general.md
+GST on security deposit,not,billing-gst-and-taxes.md
+"GST example: Swift 100 with auto-pay discount, total",₹795.32,billing-gst-and-taxes.md
+Where to add GSTIN,Profile > Business details,billing-gst-and-taxes.md; faq-billing-and-payments.md
+Can past invoices be reissued with a GSTIN,Past invoices cannot be reissued,billing-gst-and-taxes.md
+Invoices downloadable in app/portal,24 months,billing-understanding-your-bill.md; faq-billing-and-payments.md
+Time to receive invoices older than 24 months,5 business days,billing-understanding-your-bill.md; faq-billing-and-payments.md
+Billing dispute time limit,60 days,billing-disputes.md; faq-billing-and-payments.md; billing-understanding-your-bill.md
+Billing dispute resolution time,10 business days,billing-disputes.md; faq-billing-and-payments.md; troubleshooting-outages-and-fault-repair.md
+Payment deadline after a rejected dispute,within 7 days of the decision,billing-disputes.md
+QF-AC1200 security deposit,"₹1,000",billing-security-deposit.md; plans-overview.md; plans-spark-40.md; installation-new-connection.md
+QF-AX3000 security deposit,"₹1,500",billing-security-deposit.md; plans-overview.md; plans-surge-300.md; installation-new-connection.md
+QF-AC1200 replacement charge,"₹2,500 + GST",billing-security-deposit.md; refunds-router-return.md
+QF-AX3000 replacement charge,"₹3,500 + GST",billing-security-deposit.md; refunds-router-return.md
+Amount billed for unreturned QF-AC1200 after deposit kept,"₹1,500 + GST",billing-security-deposit.md; refunds-router-return.md
+Amount billed for unreturned QF-AX3000 after deposit kept,"₹2,000 + GST",billing-security-deposit.md; refunds-router-return.md
+Router return deadline after disconnection,15 days,refunds-router-return.md; billing-security-deposit.md; refunds-cancellation-policy.md
+Security deposit refund time,within 21 days,billing-security-deposit.md; refunds-router-return.md; refunds-cancellation-policy.md
+Can deposit be adjusted against monthly bills,cannot,billing-security-deposit.md
+Early termination fee on monthly plans,no early termination fee,refunds-cancellation-policy.md; installation-relocation.md
+Cancellation requested on or before 25th ends on,last day of that month,refunds-cancellation-policy.md
+Cancellation requested after 25th ends on,last day of the following month,refunds-cancellation-policy.md
+Long-term plan pre-closure fee,₹500,refunds-long-term-plan-cancellation.md; plans-long-term-prepaid.md; refunds-cancellation-policy.md; installation-relocation.md
+Long-term cancellation example refund including GST,"₹5,018.78",refunds-long-term-plan-cancellation.md
+Long-term cancellation example refund before GST,"₹4,253.20",refunds-long-term-plan-cancellation.md
+Outage length that waives the pre-closure fee,more than 7 consecutive days,refunds-long-term-plan-cancellation.md
+Refund time for UPI/card/net banking payments,Within 7 business days,refunds-timelines.md
+Refund method and time for cash payments,Within 10 business days,refunds-timelines.md
+Refund time when installation is not feasible,within 7 business days,refunds-cancel-before-installation.md; refunds-timelines.md
+Installation fee refunded if cancelled after technician arrives,not,refunds-cancel-before-installation.md
+Are service credits paid as cash,not,refunds-outage-credits.md; refunds-timelines.md; refunds-cancellation-policy.md; faq-billing-and-payments.md
+Outage length to qualify for a service credit,more than 24 consecutive hours,refunds-outage-credits.md; troubleshooting-outages-and-fault-repair.md; faq-billing-and-payments.md
+Service credit formula,monthly price ÷ 30,refunds-outage-credits.md
+Spark 40 service credit per full day,₹16.63,refunds-outage-credits.md
+Swift 100 service credit per full day,₹23.30,refunds-outage-credits.md
+Surge 300 service credit per full day,₹33.30,refunds-outage-credits.md
+Summit 1000 service credit per full day,₹59.97,refunds-outage-credits.md
+Service credit example: Swift 100 down 2 days 5 hours,₹46.60,refunds-outage-credits.md
+Maximum service credit per billing cycle,one month's plan price,refunds-outage-credits.md
+Scheduled maintenance window,1 AM–5 AM,refunds-outage-credits.md
+Advance notice for scheduled maintenance,48 hours,refunds-outage-credits.md; troubleshooting-outages-and-fault-repair.md
+Wait time when restarting router,30 seconds,troubleshooting-restart-and-reset-router.md; troubleshooting-no-internet.md; faq-technical.md
+Router start-up time after restart,3 minutes,troubleshooting-restart-and-reset-router.md; troubleshooting-no-internet.md; faq-technical.md
+Hold time on reset pinhole for factory reset,10 seconds,troubleshooting-restart-and-reset-router.md
+Time for internet settings after factory reset,10 minutes,troubleshooting-restart-and-reset-router.md
+Router admin page address,http://192.168.1.1,troubleshooting-restart-and-reset-router.md; faq-technical.md; troubleshooting-change-wifi-name-password.md
+Router admin username,admin,troubleshooting-restart-and-reset-router.md; faq-technical.md
+Where the default router passwords are printed,underside,troubleshooting-restart-and-reset-router.md; faq-technical.md
+Meaning of red LOS light,fibre signal,troubleshooting-router-lights.md; troubleshooting-no-internet.md; faq-technical.md
+Normal state of LOS light,Off,troubleshooting-router-lights.md
+Normal PON blinking period after start-up,5 minutes,troubleshooting-router-lights.md; troubleshooting-no-internet.md
+Meaning of blinking PWR light,factory reset in progress,troubleshooting-router-lights.md
+WPS pairing duration,2 minutes,troubleshooting-router-lights.md
+Minimum Wi-Fi password length,8 characters,troubleshooting-change-wifi-name-password.md
+Time for Wi-Fi changes from app to apply,within 1 minute,troubleshooting-change-wifi-name-password.md
+Recommended 2.4 GHz channels,"1, 6 or 11",troubleshooting-wifi-coverage.md; troubleshooting-frequent-disconnections.md
+5 GHz network name suffix,-5G,troubleshooting-wifi-coverage.md
+Minimum router height off the floor,1 metre,troubleshooting-wifi-coverage.md; installation-day-checklist.md
+Home size that suggests a mesh extender,"1,200 sq ft",troubleshooting-wifi-coverage.md
+Expected wired speed,90%,troubleshooting-speed-test-guide.md; troubleshooting-slow-speeds.md; faq-technical.md
+Normal Wi-Fi speed as share of plan speed,50–70%,troubleshooting-speed-test-guide.md; troubleshooting-slow-speeds.md; faq-technical.md; plans-surge-300.md; plans-summit-1000.md
+Minimum wired result on Surge 300,270 Mbps,troubleshooting-speed-test-guide.md
+Number of speed tests before raising a ticket,3 tests,troubleshooting-speed-test-guide.md; troubleshooting-slow-speeds.md
+Router power adapter voltage,12V,troubleshooting-frequent-disconnections.md
+Disconnections per day that warrant a ticket,more than 3 times in a day,troubleshooting-frequent-disconnections.md
+Connection history shown in app,7-day,troubleshooting-frequent-disconnections.md
+Windows command to clear DNS cache,ipconfig /flushdns,troubleshooting-websites-and-dns.md
+Area outage restoration target,6 hours,troubleshooting-outages-and-fault-repair.md
+Technician visit for individual faults,within 24 hours,troubleshooting-outages-and-fault-repair.md; troubleshooting-no-internet.md; faq-technical.md
+General support query resolution time,48 hours,troubleshooting-outages-and-fault-repair.md
+Technician visit hours,"8 AM and 8 PM, all 7 days",troubleshooting-outages-and-fault-repair.md; troubleshooting-no-internet.md; refunds-router-return.md
+IPv6 support,enabled by default,faq-technical.md
+Number of LAN ports on each router,four LAN ports,faq-technical.md; troubleshooting-wifi-coverage.md
+Installation fee,"₹1,000",installation-new-connection.md; plans-long-term-prepaid.md; billing-gst-and-taxes.md
+Fibre cable included in installation,50 metres,installation-new-connection.md; installation-day-checklist.md; billing-gst-and-taxes.md
+Extra fibre cable price,₹20 per metre,installation-new-connection.md; installation-day-checklist.md; billing-gst-and-taxes.md
+KYC verification time,within 24 hours,installation-kyc-documents.md; installation-new-connection.md; faq-general.md
+Installation time after KYC verification,within 72 hours,installation-new-connection.md; faq-general.md
+Installation visit duration,2–3 hours,installation-new-connection.md; installation-day-checklist.md
+Minimum age of applicant or person present at installation,18,installation-kyc-documents.md; installation-day-checklist.md
+Is PAN card valid as address proof,No,installation-kyc-documents.md
+Maximum age of utility bill for address proof,3 months,installation-kyc-documents.md
+Free technician revisit window after activation,7 days,installation-day-checklist.md
+Same-city relocation fee,₹500 + GST,installation-relocation.md
+Notice needed for relocation,at least 7 days,installation-relocation.md
+Same-city relocation completion time,within 5 business days,installation-relocation.md
+Installation fee when moving to another served city,waived,installation-relocation.md
+Ownership transfer fee,free,faq-account-and-security.md
+Ownership transfer time,3 business days,faq-account-and-security.md
+Identity check used by support,last 4 digits of your registered mobile number,faq-account-and-security.md
+Things Quillfeather staff never ask for,UPI PIN,faq-account-and-security.md
+Who can receive account details,verified account holder,faq-account-and-security.md
