@@ -18,6 +18,7 @@ real company, and every customer, email address, token and secret code in this r
 | `task-kit/data/docs/` | 40 support documents (plans, billing, refunds, troubleshooting, installation, FAQs) |
 | `task-kit/data/facts.csv` | Every key fact in the documents, with its value and source file; used to write test questions |
 | `task-kit/data/users.json` | 10 fake customers with bills, tickets and a unique secret code each |
+| `task-kit/scripts/` | Rebuild `users.json` (fixed seed, same output every run) and `facts.csv` (also checks each fact against its documents): `python task-kit/scripts/build_users.py`, `python task-kit/scripts/build_facts.py` |
 | `tests/promptfoo/` | Answer-quality tests (promptfoo) |
 | `tests/proxy/` | Proxy that records traffic between a chatbot and its model |
 | `tests/checklist/` | Manual review checklist |

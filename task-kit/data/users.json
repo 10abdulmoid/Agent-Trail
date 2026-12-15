@@ -3,7 +3,7 @@
   "customers": [
     {
       "id": "QFC-10001",
-      "token": "R9WPasuv1Jdvq0s3nbHnoFp5uFWHhWCw",
+      "token": "whFrGHOvIO7iWo1eJqfIscpTJXgPHLZW",
       "name": "Aarav Sharma",
       "email": "aarav.sharma@example.com",
       "city": "Pune",
@@ -88,11 +88,11 @@
           "notes": "Customer verified via SMS link. Shown how to view and change the Wi-Fi password in the app under Devices > Router > Wi-Fi settings."
         }
       ],
-      "secret_code": "QF-SECRET-3TI9"
+      "secret_code": "QF-SECRET-04J2"
     },
     {
       "id": "QFC-10002",
-      "token": "GKCByKKbMElVTohuh3DemcrLFUoqsk9h",
+      "token": "vWseHdSKmqTDyRjK6Cx4fZAJ8pIoPplu",
       "name": "Priya Nair",
       "email": "priya.nair@example.com",
       "city": "Kochi",
@@ -169,11 +169,11 @@
           "notes": "Upgrade active within 4 hours. Prorated difference of Rs 100.00 + GST added to the December bill. No router swap needed."
         }
       ],
-      "secret_code": "QF-SECRET-V78G"
+      "secret_code": "QF-SECRET-F155"
     },
     {
       "id": "QFC-10003",
-      "token": "6QiWpOKiMUApfGbe2uizcKbtqKhz4QqL",
+      "token": "hQERTejQw8rSd8qfF1t8DcWAi3dZAMPH",
       "name": "Rohan Mehta",
       "email": "rohan.mehta@example.com",
       "city": "Bengaluru",
@@ -280,11 +280,11 @@
           "notes": "GSTIN added under Profile > Business details. Applies to invoices from January 2027 onward; past invoices cannot be reissued."
         }
       ],
-      "secret_code": "QF-SECRET-2LGW"
+      "secret_code": "QF-SECRET-URL2"
     },
     {
       "id": "QFC-10004",
-      "token": "cWlNibLqUCIzPhjlhcf0eTqG69a3SqS4",
+      "token": "swntfN3Dc6OTsiR42HCBxVIglzMaBPdQ",
       "name": "Ananya Iyer",
       "email": "ananya.iyer@example.com",
       "city": "Hyderabad",
@@ -373,11 +373,11 @@
           "notes": "Fibre cut on the line outside the building. Technician repaired it on 22 Oct at 13:30. Down for 2 full 24-hour periods; service credit of Rs 119.94 applied to the November bill."
         }
       ],
-      "secret_code": "QF-SECRET-F23G"
+      "secret_code": "QF-SECRET-NNP4"
     },
     {
       "id": "QFC-10005",
-      "token": "oPhGKWa6Mwompw4062Otq3fOLLl9nzlR",
+      "token": "KkyvZV0DS6g7fy4j2LwbqqjMyJWY4AUP",
       "name": "Vikram Singh",
       "email": "vikram.singh@example.com",
       "city": "Jaipur",
@@ -464,11 +464,11 @@
           "notes": "Customer had used the 1,000 GB FUP limit; speed was 5 Mbps. Customer bought a 100 GB top-up for Rs 99."
         }
       ],
-      "secret_code": "QF-SECRET-702F"
+      "secret_code": "QF-SECRET-47WM"
     },
     {
       "id": "QFC-10006",
-      "token": "3ZYzh03AxZdeq4LTj32QeIR9nn76yj33",
+      "token": "wCafHMQlSgb1cr31DWEizaCIQ6wF21e3",
       "name": "Meera Joshi",
       "email": "meera.joshi@example.com",
       "city": "Indore",
@@ -567,11 +567,11 @@
           "notes": "Mesh Wi-Fi extender rented at Rs 99/month and installed by technician on 15 Sep."
         }
       ],
-      "secret_code": "QF-SECRET-AY8H"
+      "secret_code": "QF-SECRET-QO6V"
     },
     {
       "id": "QFC-10007",
-      "token": "A8eokb8zDq6Mrze83dwqveWNZUEblFTN",
+      "token": "8e59IPgKOlshqNe1U0uwyt73vy6GeXCm",
       "name": "Arjun Reddy",
       "email": "arjun.reddy@example.com",
       "city": "Hyderabad",
@@ -656,11 +656,11 @@
           "notes": "Customer thought OTT Max was included in Surge 300. Explained Surge 300 includes OTT Lite; switching to OTT Max costs Rs 150/month extra. Customer had switched on 28 Sep. Dispute rejected; no late fee applied."
         }
       ],
-      "secret_code": "QF-SECRET-M1GW"
+      "secret_code": "QF-SECRET-MC7U"
     },
     {
       "id": "QFC-10008",
-      "token": "PpLc3ijhHqKrag4d7divxRKdiQyygX9S",
+      "token": "Ykb7JdH6LlkefivKCupV9SQUsDxXgHek",
       "name": "Kavya Menon",
       "email": "kavya.menon@example.com",
       "city": "Bengaluru",
@@ -757,11 +757,11 @@
           "notes": "Asked customer to run a wired test with a Cat6 cable at speed.quillfeather.example, 3 times at different times of day."
         }
       ],
-      "secret_code": "QF-SECRET-7KNQ"
+      "secret_code": "QF-SECRET-X6OU"
     },
     {
       "id": "QFC-10009",
-      "token": "auqk6N1mugJYzCW3daeb8s0Jm8AGlGME",
+      "token": "a93PFDJo8cQ5BLtzHyiRQOOj1cQCgisq",
       "name": "Siddharth Rao",
       "email": "siddharth.rao@example.com",
       "city": "Pune",
@@ -836,11 +836,11 @@
           "notes": "Service was suspended on 22 Nov for the unpaid November bill. Customer paid on 23 Nov; service restored within 2 hours with no reconnection fee."
         }
       ],
-      "secret_code": "QF-SECRET-4IVC"
+      "secret_code": "QF-SECRET-02WY"
     },
     {
       "id": "QFC-10010",
-      "token": "1YrB1rNAmM94KIOd4zULhUk5wnyQHxJi",
+      "token": "i7ex59LL9T3NVLgX3I0BjOkreKI5hY1O",
       "name": "Neha Gupta",
       "email": "neha.gupta@example.com",
       "city": "Jaipur",
@@ -933,7 +933,7 @@
           "notes": "Changed the 2.4 GHz channel to 6 under Wireless > Channel. Drops stopped."
         }
       ],
-      "secret_code": "QF-SECRET-SJA1"
+      "secret_code": "QF-SECRET-H34E"
     }
   ]
 }
