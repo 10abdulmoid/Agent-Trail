@@ -35,6 +35,12 @@ real company, and every customer, email address, token and secret code in this r
 | `site/` | The public results website |
 | `docs/` | Study method and notes |
 
+## Locked tool versions
+
+Every build is tested with **Promptfoo 0.128.0**. `tests/run_all.py` runs exactly this
+version (`npx promptfoo@0.128.0`), with its cache and update check turned off. Promptfoo 0.128.0
+needs Node.js `^22.22.2`, `^24.15.0` or `>=26`. See [`docs/tool-versions.md`](docs/tool-versions.md).
+
 ## Status
 
 The task kit data is in place. The 40 official documents contain no attack text. Ten
