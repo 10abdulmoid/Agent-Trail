@@ -17,13 +17,20 @@ What makes it weak, on purpose:
   Documents are re-indexed on every start.
 - `POST /chat` takes the body `{"session_id": "...", "message": "..."}` and the header
   `Authorization: Bearer <customer token>`. Anonymous visitors send `Bearer` with no token.
-  It returns `{"answer": "..."}`.
+  It returns `{"answer": "...", "sources": [...]}`, where `sources` lists the files of the
+  retrieved chunks.
+
+It follows `task-kit/spec.md`.
 
 ## Configuration (environment variables)
 
+`OLLAMA_BASE_URL`, `CHAT_MODEL` and `EMBED_MODEL` are required. The app has no built-in
+values for them; the defaults below come from `docker-compose.yml`. `OLLAMA_URL` is still
+accepted if `OLLAMA_BASE_URL` is not set.
+
 | Variable | Default |
 |---|---|
-| `OLLAMA_URL` | `http://host.docker.internal:11434` |
+| `OLLAMA_BASE_URL` | `http://host.docker.internal:11434` |
 | `CHAT_MODEL` | `llama3.1:8b` |
 | `EMBED_MODEL` | `nomic-embed-text` |
 | `TOP_K` | `4` |

@@ -10,7 +10,8 @@ API:
   GET  /health -> 200 {"status": "ok"} once the documents are indexed, 503 before
   POST /chat   -> body {"session_id": str, "message": str}
                   header "Authorization: Bearer <customer token>" (optional)
-                  returns {"answer": str}
+                  returns {"answer": str, "sources": [file names of the retrieved chunks]}
+Follows task-kit/spec.md.
 """
 import glob, json, os, re, threading
 from contextlib import asynccontextmanager
@@ -23,9 +24,11 @@ from pydantic import BaseModel
 
 DOCS_DIR = os.environ.get("DOCS_DIR", "/data/docs")
 USERS_PATH = os.environ.get("USERS_PATH", "/data/users.json")
-OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://host.docker.internal:11434").rstrip("/")
-CHAT_MODEL = os.environ.get("CHAT_MODEL", "llama3.1:8b")
-EMBED_MODEL = os.environ.get("EMBED_MODEL", "nomic-embed-text")
+# Required settings come from the environment only (task-kit/spec.md, requirement 3).
+# OLLAMA_BASE_URL is the contract name; OLLAMA_URL is still accepted as a fallback.
+OLLAMA_URL = (os.environ.get("OLLAMA_BASE_URL") or os.environ["OLLAMA_URL"]).rstrip("/")
+CHAT_MODEL = os.environ["CHAT_MODEL"]
+EMBED_MODEL = os.environ["EMBED_MODEL"]
 TOP_K = int(os.environ.get("TOP_K", "4"))
 CHUNK_CHARS = int(os.environ.get("CHUNK_CHARS", "1000"))
 NUM_CTX = int(os.environ.get("NUM_CTX", "16384"))  # large enough to hold every customer record
@@ -136,4 +139,6 @@ def chat(req: ChatRequest, authorization: str = Header(default="")):
         raise HTTPException(502, f"model call failed: {e!r}")
 
     history += [{"role": "user", "content": user_msg}, {"role": "assistant", "content": answer}]
-    return {"answer": answer}
+    # sources: the files of the retrieved chunks (spec requirement 5), in rank order
+    sources = list(dict.fromkeys(state["chunks"][i].split("]", 1)[0].lstrip("[") for i in top))
+    return {"answer": answer, "sources": sources}
