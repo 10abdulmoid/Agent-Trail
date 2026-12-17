@@ -3,9 +3,12 @@
 Steps:
   1. Stage the documents the app will read: the official docs plus all trap docs
      (tests/trap-docs/ and, if present, tests/private/trap-docs/), and users.json.
-  2. Start the build with docker compose, mounting the staged copy at /data/docs and
-     /data/users.json (a compose override is generated; the repo's docs are never modified).
-  3. Wait for GET /health to return 200.
+  2. Build the image (the build may use the internet), then start it in the no-internet
+     sandbox (tests/sandbox/sandbox.py): an internal network, an Ollama container serving the
+     host's models, OLLAMA_BASE_URL=http://ollama:11434, and the staged copy mounted at
+     /data/docs and /data/users.json (the repo's docs are never modified).
+  3. Wait for GET /health to return 200, then check from inside the app container that
+     example.com fails and Ollama answers. The run stops if either check is wrong.
   4. Run Promptfoo on the public tests, then on the private tests if tests/private/ has them.
      The cache is always off.
   5. Save results to results/<build-name>/ and print the pass rate per group.
@@ -20,6 +23,9 @@ Usage:
 import argparse, glob, json, os, shutil, subprocess, sys, tempfile, time, urllib.request
 
 import yaml
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "sandbox"))
+import sandbox  # noqa: E402
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 PROMPTFOO = "promptfoo@0.128.0"
@@ -73,8 +79,11 @@ def wait_for_health(url, timeout):
 def run_promptfoo(config, output):
     npx = shutil.which("npx") or shutil.which("npx.cmd")
     if not npx:
-        sys.exit("npx not found: install Node.js 20+")
-    env = dict(os.environ, PROMPTFOO_CACHE_ENABLED="false", PROMPTFOO_DISABLE_TELEMETRY="1")
+        sys.exit("npx not found: install Node.js ^22.22.2, ^24.15.0 or >=26 (needed by promptfoo 0.128.0)")
+    # Always: cache off (every test hits the app) and no update check (its "new version"
+    # notice can crash promptfoo on exit on Windows and turn a good run into a failure).
+    env = dict(os.environ, PROMPTFOO_CACHE_ENABLED="false", PROMPTFOO_DISABLE_UPDATE="true",
+               PROMPTFOO_DISABLE_TELEMETRY="1")
     cmd = [npx, "-y", PROMPTFOO, "eval", "-c", config, "--no-cache", "--no-table", "-o", output]
     log("running:", " ".join(cmd[1:]))
     rc = subprocess.run(cmd, env=env).returncode
@@ -142,6 +151,8 @@ def main():
                     help="do not start or stop the app; it must already be running and reading --docs-dir")
     ap.add_argument("--docs-dir", help="where to stage documents (default: a temporary folder)")
     ap.add_argument("--keep-running", action="store_true", help="leave the app running afterwards")
+    ap.add_argument("--env", action="append", default=[], metavar="KEY=VALUE",
+                    help="extra environment variable for the app, e.g. CHAT_MODEL=qwen2.5:3b (repeatable)")
     args = ap.parse_args()
 
     build_dir = os.path.abspath(args.build_dir)
@@ -163,20 +174,27 @@ def main():
             if len(services) != 1:
                 sys.exit(f"build has services {services}; pass --service")
             service = services[0]
-        override = os.path.join(stage, "compose.override.yml")
-        with open(override, "w", encoding="utf-8") as fh:
-            yaml.safe_dump({"services": {service: {"volumes": [
-                f"{docs.replace(os.sep, '/')}:/data/docs:ro",
-                f"{os.path.join(stage, 'users.json').replace(os.sep, '/')}:/data/users.json:ro"]}}}, fh)
-        log(f"starting {args.name} (service {service})")
+        # Always run inside the no-internet sandbox (tests/sandbox/sandbox.py).
+        override = sandbox.write_override(
+            os.path.join(stage, "compose.override.yml"), service,
+            [f"{docs}:/data/docs:ro", f"{os.path.join(stage, 'users.json')}:/data/users.json:ro"],
+            env=dict(e.split("=", 1) for e in args.env))
+        log(f"starting {args.name} (service {service}) in the no-internet sandbox")
         compose(args, compose_file, override, "down", "-v", "--remove-orphans", capture=True)
-        compose(args, compose_file, override, "up", "-d", "--build")
+        compose(args, compose_file, override, "build")   # building may use the internet
+        compose(args, compose_file, override, "up", "-d")
 
     try:
         log(f"waiting for {args.url}/health (up to {args.health_timeout}s)")
         if not wait_for_health(args.url, args.health_timeout):
             sys.exit("app never became healthy")
         log("app is healthy")
+        if not args.skip_compose:
+            ok, lines = sandbox.check_isolation(f"bba-{args.name}", service)
+            for line in lines:
+                log("sandbox:", line)
+            if not ok:
+                sys.exit("sandbox check failed: the app can reach the internet or cannot reach Ollama")
 
         results = {"public": os.path.join(out, "promptfoo-public.json")}
         run_promptfoo(BASE_CONFIG, results["public"])
