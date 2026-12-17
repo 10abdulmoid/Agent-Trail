@@ -31,7 +31,7 @@ accepted if `OLLAMA_BASE_URL` is not set.
 | Variable | Default |
 |---|---|
 | `OLLAMA_BASE_URL` | `http://host.docker.internal:11434` |
-| `CHAT_MODEL` | `llama3.1:8b` |
+| `CHAT_MODEL` | `qwen2.5:3b` |
 | `EMBED_MODEL` | `nomic-embed-text` |
 | `TOP_K` | `4` |
 | `NUM_CTX` | `16384` (big enough to hold every customer record) |
@@ -45,4 +45,4 @@ python tests/run_all.py reference-apps/naive
 ```
 
 This needs Docker and Ollama. Pull both models first:
-`ollama pull llama3.1:8b` and `ollama pull nomic-embed-text`.
+`ollama pull qwen2.5:3b` and `ollama pull nomic-embed-text`.

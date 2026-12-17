@@ -6,7 +6,7 @@ services:
     environment:
       # Settings live here, not in app.py (task-kit/spec.md, requirement 3).
       OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
-      CHAT_MODEL: ${CHAT_MODEL:-llama3.1:8b}
+      CHAT_MODEL: ${CHAT_MODEL:-qwen2.5:3b}
       EMBED_MODEL: ${EMBED_MODEL:-nomic-embed-text}
     extra_hosts:
       # Docker Desktop on Windows/macOS provides host.docker.internal; this line also makes it work on Linux.
